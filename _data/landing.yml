@@ -1,0 +1,100 @@
+# ============================================================
+# ARQUIVO DE CONFIGURAÇÃO DA LANDING PAGE - GIZ DIGITAL
+# Edite este arquivo para atualizar o conteúdo da página
+# ============================================================
+
+# --- NAVBAR ---
+navbar:
+  cta_texto: "Quero me inscrever"
+  cta_link: "#inscricao"
+
+# --- HERO ---
+hero:
+  titulo: "Seu giz, seu plano de aula e novas possibilidades."
+  subtitulo: "O digital a serviço do seu talento, não o contrário."
+  cta_texto: "Quero transformar minhas aulas"
+  cta_link: "#inscricao"
+  destaque_texto: "Professores aprendem, compartilham e crescem"
+  destaque_palavra: "juntos."
+  # Imagens do hero — substitua pelos URLs ou caminhos reais
+  imagem_esquerda: "https://images.unsplash.com/photo-1544717305-2782549b5136?w=900&q=80"
+  imagem_direita: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&q=80"
+
+# --- FEATURES (5 colunas) ---
+features:
+  titulo: "Tudo que você precisa em um só lugar"
+  items:
+    - icone: "🎓"
+      cor: "#7b2fff"
+      titulo: "Cursos e Trilhas de Aprendizagem Digital"
+      descricao: "Trilhas práticas e flexíveis para você aprender no seu ritmo e aplicar na sua realidade."
+      imagem: "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=500&q=80"
+      imagem2: "https://images.unsplash.com/photo-1587614382346-4ec70e388b28?w=500&q=80"
+    - icone: "📁"
+      cor: "#00b894"
+      titulo: "Acervo de Recursos Pedagógicos"
+      descricao: "Materiais prontos, planos de aula, atividades e ferramentas para facilitar sua rotina."
+      imagem: "https://images.unsplash.com/photo-1517842645767-c639042777db?w=500&q=80"
+      imagem2: "https://images.unsplash.com/photo-1606761568499-6d2451b23c66?w=500&q=80"
+    - icone: "🏆"
+      cor: "#f39c12"
+      titulo: "Certificações"
+      descricao: "Valide suas conquistas e fortaleça seu desenvolvimento profissional."
+      imagem: "https://cdn.creativefabrica.com/2025/01/09/Vintage-Story-Fonts-113505112-9-580x387.jpg"
+      imagem2: "https://images.unsplash.com/photo-1581726690015-c9861fa5057f?w=500&q=80"
+    - icone: "👥"
+      cor: "#00d4ff"
+      titulo: "Comunidade Docente"
+      descricao: "Troque experiências, tire dúvidas e construa conhecimento com quem vive a sala de aula."
+      imagem: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=500&q=80"
+      imagem2: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=500&q=80"
+    - icone: "📅"
+      cor: "#e84393"
+      titulo: "Eventos Giz Digital"
+      descricao: "Participe de lives, webinars e encontros exclusivos com especialistas e professores."
+      imagem: "https://images.unsplash.com/photo-1560439514-4e9645039924?w=500&q=80"
+      imagem2: "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=500&q=80"
+
+# --- DEPOIMENTOS ---
+depoimentos:
+  titulo: "O que nossos professores dizem"
+  items:
+    - nome: "Professora Juliana"
+      texto: "O Giz Digital me ajudou a perder o medo da tecnologia e hoje minhas aulas são muito mais interativas!"
+      avatar: "https://randomuser.me/api/portraits/women/44.jpg"
+    - nome: "Professor Carlos"
+      texto: "Os materiais prontos e as trilhas práticas economizam meu tempo e melhoram meus resultados."
+      avatar: "https://randomuser.me/api/portraits/men/32.jpg"
+    - nome: "Professora Mariana"
+      texto: "A comunidade é incrível! Sempre encontro apoio e ideias para minhas aulas."
+      avatar: "https://randomuser.me/api/portraits/women/68.jpg"
+    - nome: "Professora Renata"
+      texto: "Conquistei minha certificação e isso abriu portas na minha carreira."
+      avatar: "https://randomuser.me/api/portraits/women/26.jpg"
+    - nome: "Professor Diego"
+      texto: "Os eventos ao vivo trazem conteúdos atuais e que realmente fazem a diferença."
+      avatar: "https://randomuser.me/api/portraits/men/75.jpg"
+
+# --- INSCRIÇÃO ---
+inscricao:
+  titulo: "Comece sua jornada digital hoje"
+  subtitulo: "Junte-se a centenas de professores que já transformaram sua prática pedagógica"
+  cta_texto: "Quero me inscrever gratuitamente"
+  cta_link: "https://forms.gle/KNW9jiAM3iY54tjv7"
+  nota: "Sem cartão de crédito. Primeiros módulos gratuitos."
+
+# --- RODAPÉ ---
+rodape:
+  texto: "© 2026 Giz Digital. Letramento digital docente com trocas reais."
+  links:
+    - texto: "Política de Privacidade"
+      link: "#"
+    - texto: "Termos de Uso"
+      link: "#"
+  redes_sociais:
+    - nome: "Instagram"
+      link: "https://instagram.com/"
+      icone: "instagram"
+    - nome: "YouTube"
+      link: "https://youtube.com/"
+      icone: "youtube"

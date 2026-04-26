@@ -1,0 +1,19 @@
+title: Giz Digital
+description: Letramento digital docente com trocas reais
+baseurl: "/giz-digital"   # nome do repositório no GitHub
+url: "https://seu-usuario.github.io"  # troque pelo seu usuário GitHub
+
+data_dir: _data
+
+plugins:
+  - jekyll-feed
+
+markdown: kramdown
+highlighter: rouge
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - docker-compose.yml
+  - README.md
+  - node_modules

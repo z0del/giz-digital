@@ -1,0 +1,163 @@
+---
+layout: default
+---
+
+{% assign lp = site.data.landing %}
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar">
+  <a href="#" class="navbar-logo">
+    <!-- <img src="{{ '/assets/img/logo.jpg' | relative_url }}" alt="{{ site.title }}" -->
+  </a>
+  <div class="navbar-links">
+    <a href="#features">Recursos</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="{{ lp.navbar.cta_link }}" class="btn-nav">{{ lp.navbar.cta_texto }}</a>
+  </div>
+  <button class="nav-toggle" aria-label="Menu">&#9776;</button>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="inicio">
+  <div class="hero-split">
+
+    <!-- Lado esquerdo: texto + imagem de fundo -->
+    <div class="hero-left">
+      <div class="hero-left-bg" style="background-image: url('{{ lp.hero.imagem_esquerda }}')"></div>
+      <div class="hero-left-overlay"></div>
+      <div class="hero-left-content">
+        <a href="#" class="hero-logo-wrap">
+          <img src="{{ '/assets/img/logo_large.png' | relative_url }}" alt="{{ site.title }}" class="hero-logo" />
+        </a>
+        <h1 class="hero-titulo">{{ lp.hero.titulo }}</h1>
+        <p class="hero-subtitulo">{{ lp.hero.subtitulo }}</p>
+        <a href="{{ lp.hero.cta_link }}" class="btn-hero">{{ lp.hero.cta_texto }}</a>
+      </div>
+    </div>
+
+    <!-- Lado direito: imagem + destaque -->
+    <div class="hero-right">
+      <div class="hero-right-bg" style="background-image: url('{{ lp.hero.imagem_direita }}')"></div>
+      <div class="hero-right-overlay"></div>
+      <div class="hero-right-content">
+        <p class="hero-destaque">
+          {{ lp.hero.destaque_texto }}
+          <strong>{{ lp.hero.destaque_palavra }}</strong>
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== FEATURES ===================== -->
+<section class="features" id="features">
+  <div class="container">
+    <!-- Cabeçalhos das colunas -->
+    <div class="features-header">
+      {% for item in lp.features.items %}
+      <div class="fh-col">
+        <div class="fh-icon" style="background: {{ item.cor }}22; color: {{ item.cor }};">{{ item.icone }}</div>
+        <h3 style="color: {{ item.cor }}">{{ item.titulo }}</h3>
+      </div>
+      {% endfor %}
+    </div>
+
+    <!-- Linha 1 de imagens -->
+    <div class="features-row">
+      {% for item in lp.features.items %}
+      <div class="feature-cell">
+        <img src="{{ item.imagem }}" alt="{{ item.titulo }}" loading="lazy" />
+      </div>
+      {% endfor %}
+    </div>
+
+    <!-- Descrições -->
+    <div class="features-desc">
+      {% for item in lp.features.items %}
+      <div class="fd-col">
+        <p>{{ item.descricao }}</p>
+      </div>
+      {% endfor %}
+    </div>
+
+    <!-- Linha 2 de imagens -->
+    <div class="features-row">
+      {% for item in lp.features.items %}
+      <div class="feature-cell">
+        <img src="{{ item.imagem2 }}" alt="{{ item.titulo }} 2" loading="lazy" />
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DEPOIMENTOS ===================== -->
+<section class="depoimentos" id="depoimentos">
+  <div class="container">
+    <h2 class="dep-titulo">{{ lp.depoimentos.titulo }}</h2>
+    <div class="dep-grid">
+      {% for dep in lp.depoimentos.items %}
+      <div class="dep-card">
+        <p class="dep-texto">"{{ dep.texto }}"</p>
+        <div class="dep-autor">
+          <img src="{{ dep.avatar }}" alt="{{ dep.nome }}" class="dep-avatar" />
+          <span class="dep-nome">– {{ dep.nome }}</span>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA FINAL ===================== -->
+<section class="cta-final" id="inscricao">
+  <div class="cta-glow"></div>
+  <div class="container cta-content">
+    <h2>{{ lp.inscricao.titulo }}</h2>
+    <p>{{ lp.inscricao.subtitulo }}</p>
+    <a href="{{ lp.inscricao.cta_link }}" class="btn-hero" target="_blank">{{ lp.inscricao.cta_texto }}</a>
+    <span class="cta-nota">{{ lp.inscricao.nota }}</span>
+  </div>
+</section>
+
+<!-- ===================== RODAPÉ ===================== -->
+<footer class="rodape">
+  <div class="container rodape-inner">
+    <img src="{{ '/assets/img/logo.jpg' | relative_url }}" alt="{{ site.title }}" class="rodape-logo" />
+    <p>{{ lp.rodape.texto }}</p>
+    <div class="rodape-links">
+      {% for link in lp.rodape.links %}
+      <a href="{{ link.link }}">{{ link.texto }}</a>
+      {% endfor %}
+    </div>
+    <div class="rodape-social">
+      {% for rede in lp.rodape.redes_sociais %}
+      <a href="{{ rede.link }}" target="_blank" aria-label="{{ rede.nome }}">
+        {% if rede.icone == "instagram" %}
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        {% elsif rede.icone == "youtube" %}
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.95C5.12 20 12 20 12 20s6.88 0 8.59-.47a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+        {% endif %}
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.querySelector('.nav-toggle').addEventListener('click', function() {
+    document.querySelector('.navbar-links').classList.toggle('open');
+  });
+
+  // Staggered card animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.dep-card, .feature-cell').forEach(el => observer.observe(el));
+</script>

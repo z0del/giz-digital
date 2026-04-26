@@ -1,0 +1,35 @@
+# Jekyll build
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Bundler / Ruby
+.bundle/
+vendor/
+vendor/bundle/
+Gemfile.lock
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker overrides locais
+docker-compose.override.yml
+
+# Temporary
+tmp/
+.cache/
+
+# Env files
+.env
+.env.*
